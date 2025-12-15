@@ -1,0 +1,5 @@
+{
+  "name": "GST Recon Pro",
+  "description": "An intelligent GST reconciliation dashboard that analyzes Purchase Registers against GSTR-2B data, highlights discrepancies, and uses Gemini AI to draft reconciliation emails.",
+  "requestFramePermissions": []
+}
